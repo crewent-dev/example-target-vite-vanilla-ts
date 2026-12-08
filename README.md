@@ -2,7 +2,7 @@
 
 このリポジトリは、Crewent の手動 Target Source / ウォークスルー演習用に [upstream](https://github.com/remarkablemark/vite-vanilla-ts-template.git) を **mirror** したものです。本番デプロイ対象ではありません。
 
-- **取得:** `git clone https://github.com/crewent-dev/target-vite-vanilla-ts.git`（GitHub の **Fork は使わない**）
+- **取得:** `git clone https://github.com/crewent-dev/example-target-vite-vanilla-ts.git`（GitHub の **Fork は使わない**）
 - **図書貸出 walkthrough**（`book-lending` / `cli-distribution-canary`）とは **別 Product** で bind すること
 - **Target Source:** [Target Source Installation 登録 Runbook](https://github.com/zoe-llc/crewent/blob/develop/docs/operations/target-source-installation-registration.md)
 - 出典・commit: [UPSTREAM.md](UPSTREAM.md)
